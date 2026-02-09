@@ -1,0 +1,9 @@
+C:\Users\Luciano Bergaglio\OneDrive\Desktop\Proyectos\my-erp\src\main\java\com\myerp\domain\exception\DuplicatedDataException.java
+C:\Users\Luciano Bergaglio\OneDrive\Desktop\Proyectos\my-erp\src\main\java\com\myerp\domain\exception\NotFoundEntityException.java
+C:\Users\Luciano Bergaglio\OneDrive\Desktop\Proyectos\my-erp\src\main\java\com\myerp\domain\exception\NotValidDataException.java
+C:\Users\Luciano Bergaglio\OneDrive\Desktop\Proyectos\my-erp\src\main\java\com\myerp\domain\model\Client.java
+C:\Users\Luciano Bergaglio\OneDrive\Desktop\Proyectos\my-erp\src\main\java\com\myerp\Main.java
+C:\Users\Luciano Bergaglio\OneDrive\Desktop\Proyectos\my-erp\src\main\java\com\myerp\repository\ClientRepository.java
+C:\Users\Luciano Bergaglio\OneDrive\Desktop\Proyectos\my-erp\src\main\java\com\myerp\repository\InMemoryClientRepository.java
+C:\Users\Luciano Bergaglio\OneDrive\Desktop\Proyectos\my-erp\src\main\java\com\myerp\service\ClientService.java
+C:\Users\Luciano Bergaglio\OneDrive\Desktop\Proyectos\my-erp\src\main\java\com\myerp\ui\ClientMenu.java

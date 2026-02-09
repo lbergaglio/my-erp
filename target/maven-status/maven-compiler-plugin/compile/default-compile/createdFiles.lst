@@ -1,0 +1,9 @@
+com\myerp\domain\model\Client.class
+com\myerp\repository\ClientRepository.class
+com\myerp\ui\ClientMenu.class
+com\myerp\repository\InMemoryClientRepository.class
+com\myerp\Main.class
+com\myerp\service\ClientService.class
+com\myerp\domain\exception\DuplicatedDataException.class
+com\myerp\domain\exception\NotValidDataException.class
+com\myerp\domain\exception\NotFoundEntityException.class
